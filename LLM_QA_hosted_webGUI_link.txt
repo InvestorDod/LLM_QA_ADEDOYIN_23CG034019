@@ -1,8 +1,8 @@
-﻿Name: Adedoyin Dave4
+Name: Adedoyin David
 Matric Number: 23CG034019
 
-Live URL: https://llm-qa-osarenkhoe-23cg034140.onrender.com/
-GitHub Repository: https://github.com/Dre-coder/LLM_QA_Osho_23CG034142
+Live URL: https://llm-qa-adedoyin-23cg034019.onrender.com
+GitHub Repository: https://github.com/InvestorDod/LLM_QA_ADEDOYIN_23CG034019
 
 Instructions:
 1. Deploy the application to Render.com
